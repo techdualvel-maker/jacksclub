@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack's Club | Luxury Hair Salon &amp; Beauty Studio</title>
+  <meta name="description"
+    content="Jack's Club – a premium unisex salon offering expert haircuts, beard styling, hair spa, facials and grooming across 7+ branches." />
+  <meta name="theme-color" content="#0B192A" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+
+  <!-- SVG sprite (icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-scissors" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12" />
+      </g>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M19 12H5M11 18l-6-6 6-6" />
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="M7 17 17 7M8 7h9v9" />
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+        d="m6 9 6 6 6-6" />
+    </symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M9.6 5C5.9 6.6 3.5 9.7 3.5 13.6V19h6.2v-6.2H6.6c0-2.4 1.4-4.4 3.9-5.6L9.6 5Zm10.9 0c-3.7 1.6-6.1 4.7-6.1 8.6V19h6.2v-6.2h-3.1c0-2.4 1.4-4.4 3.9-5.6L20.5 5Z" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z" />
+        <circle cx="12" cy="9.5" r="2.5" />
+      </g>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+        d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+      </g>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7v5l3 2" />
+      </g>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21a8 8 0 0 1 16 0" />
+      </g>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path d="M16 3v4M8 3v4M3 10h18" />
+      </g>
+    </symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+        d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3Z" />
+    </symbol>
+    <symbol id="i-award" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="9" r="6" />
+        <path d="m8.5 14-1.5 7 5-3 5 3-1.5-7" />
+      </g>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15" />
+        <path d="M5 19 13 11" />
+      </g>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+      </g>
+    </symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.1L14.1 2C10.8 2 10 4.5 10 6.1v2.4H7.6V12H10v10h4V12h3l.4-3.5H14Z" />
+    </symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z" />
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+        d="m5 12.5 4.5 4.5L19 7.5" />
+    </symbol>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Jack's Club home">
+        <img class="logo__img" src="assets/images/logo.png" alt="" width="52" height="52" />
+        <span class="logo__text">Jack's <em>Club</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link is-active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item--dropdown">
+            <a href="#services" class="nav__link">Services <svg class="nav__chev">
+                <use href="#i-chevron-down" />
+              </svg></a>
+            <ul class="dropdown">
+              <li><a href="#services">Hair Cut &amp; Styling</a></li>
+              <li><a href="#services">Beard Grooming</a></li>
+              <li><a href="#services">Hair Spa &amp; Colour</a></li>
+              <li><a href="#services">Facial &amp; Skin Care</a></li>
+              <li><a href="#services">Bridal Makeup</a></li>
+            </ul>
+          </li>
+          <li><a href="#branches" class="nav__link">Branches</a></li>
+          <li><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li><a href="#contact" class="nav__link">Contact Us</a></li>
+        </ul>
+        <a href="#appointment" class="btn btn--primary nav__cta-mobile">Enquiry Now</a>
+      </nav>
+
+      <a href="#appointment" class="btn btn--primary header__cta">Enquiry Now</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/images/hero-salon.jpg" alt="" />
+      </div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <figure class="hero__portrait reveal" data-delay="200">
+          <img src="assets/images/hero-portrait.jpg" alt="Client with a sharp skin-fade haircut" />
+          <figcaption class="hero__rating">
+            <span class="stars"><svg>
+                <use href="#i-star" />
+              </svg><svg>
+                <use href="#i-star" />
+              </svg><svg>
+                <use href="#i-star" />
+              </svg><svg>
+                <use href="#i-star" />
+              </svg><svg>
+                <use href="#i-star" />
+              </svg></span>
+            <span><strong>4.9</strong> from 2,000+ clients</span>
+          </figcaption>
+        </figure>
+
+        <div class="hero__content">
+          <span class="badge reveal">UniSex Salon</span>
+          <h1 class="hero__title reveal" data-delay="100">
+            Luxury Hair <br />Salon &amp; Beauty <br /><span class="text-accent">Studio</span>
+          </h1>
+          <p class="hero__lead reveal" data-delay="200">Redefining beauty through professional care, creativity, and
+            personalized service.</p>
+          <div class="hero__actions reveal" data-delay="300">
+            <a href="#appointment" class="btn btn--primary btn--lg">Enquiry Now <svg>
+                <use href="#i-arrow-right" />
+              </svg></a>
+            <a href="#services" class="btn btn--ghost btn--lg">Explore Services</a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section"><span></span></a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about__intro reveal">
+          <span class="eyebrow">About Jack's Club</span>
+          <p class="about__text">
+            At Jack's Club, we combine <em>expert craftsmanship</em> with premium grooming services to help you look
+            your best.
+            Our skilled professionals deliver personalized haircuts, beard styling, and grooming in a modern,
+            comfortable setting.
+            We use high-quality products and the latest techniques to ensure exceptional results every visit.
+            Your style, confidence, and satisfaction are at the heart of everything we do.
+          </p>
+        </div>
+
+        <ul class="stats">
+          <li class="stat reveal"><span class="stat__num"><span data-count="7">0</span>+</span><span
+              class="stat__label">Years of Experience</span></li>
+          <li class="stat reveal" data-delay="100"><span class="stat__num"><span data-count="10">0</span>+</span><span
+              class="stat__label">Services</span></li>
+          <li class="stat reveal" data-delay="200"><span class="stat__num"><span data-count="7">0</span>+</span><span
+              class="stat__label">Branches</span></li>
+          <li class="stat reveal" data-delay="300"><span class="stat__num"><span data-count="50">0</span>+</span><span
+              class="stat__label">Specialists</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="services section section--dark" id="services">
+      <svg class="deco deco--1" aria-hidden="true">
+        <use href="#i-scissors" />
+      </svg>
+      <svg class="deco deco--2" aria-hidden="true">
+        <use href="#i-sparkle" />
+      </svg>
+      <svg class="deco deco--3" aria-hidden="true">
+        <use href="#i-scissors" />
+      </svg>
+
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text reveal">
+            <span class="eyebrow eyebrow--light">What we do</span>
+            <h2 class="section-title">Services</h2>
+            <p class="section-desc">Discover premium salon services designed to enhance your style, confidence, and
+              natural beauty.</p>
+          </div>
+          <div class="section-head__actions reveal" data-delay="100">
+            <a href="#appointment" class="btn btn--light">View All</a>
+            <div class="slider-nav">
+              <button class="slider-btn" data-slider-prev="services-track" aria-label="Previous services"><svg>
+                  <use href="#i-arrow-left" />
+                </svg></button>
+              <button class="slider-btn" data-slider-next="services-track" aria-label="Next services"><svg>
+                  <use href="#i-arrow-right" />
+                </svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider slider--bleed">
+        <ul class="slider__track" id="services-track">
+          <li class="service-card">
+            <img src="assets/images/service-haircut.jpg" alt="Precision haircut" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">01</span>
+              <h3>Hair Cut</h3>
+              <p>Precision cuts tailored to your unique style.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book a hair cut"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-beard.jpg" alt="Beard trim with scissors" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">02</span>
+              <h3>Beard Styling</h3>
+              <p>Sculpted lines and shapes that frame your face.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book beard styling"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-shave.jpg" alt="Hot towel shave" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">03</span>
+              <h3>Royal Shave</h3>
+              <p>Hot towel, straight razor, smooth finish.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book a royal shave"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-styling.jpg" alt="Blow-dry styling" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">04</span>
+              <h3>Hair Styling</h3>
+              <p>Blow-dry, curls and looks for every occasion.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book hair styling"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-hairspa.jpg" alt="Relaxing hair spa wash" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">05</span>
+              <h3>Hair Spa</h3>
+              <p>Deep nourishment for strong, healthy hair.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book a hair spa"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-facial.jpg" alt="Facial treatment" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">06</span>
+              <h3>Facial &amp; Cleanup</h3>
+              <p>Glow-boosting treatments for every skin type.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book a facial"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-makeup.jpg" alt="Bridal makeup application" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">07</span>
+              <h3>Bridal Makeup</h3>
+              <p>Flawless, long-lasting looks for your big day.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book bridal makeup"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+          <li class="service-card">
+            <img src="assets/images/service-massage.jpg" alt="Hot stone body massage" loading="lazy" />
+            <div class="service-card__body">
+              <span class="service-card__num">08</span>
+              <h3>Body Massage</h3>
+              <p>Unwind with soothing, restorative therapies.</p>
+              <a href="#appointment" class="service-card__link" aria-label="Book a body massage"><svg>
+                  <use href="#i-arrow-up-right" />
+                </svg></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= BRANCHES ================= -->
+    <section class="branches section" id="branches">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="reveal">
+            <span class="eyebrow">Find us near you</span>
+            <h2 class="section-title">Branches</h2>
+          </div>
+          <p class="section-desc reveal" data-delay="100">Discover premium salon services designed to enhance your
+            style, confidence, and natural beauty — now at 7+ locations across the city.</p>
+        </div>
+
+        <div class="branches__grid">
+          <figure class="branches__feature reveal">
+            <img src="assets/images/branch-featured.jpg" alt="Jack's Club flagship salon interior" loading="lazy" />
+            <figcaption>
+              <span class="badge badge--glass">Flagship</span>
+              <h3>Anna Nagar</h3>
+              <p><svg>
+                  <use href="#i-clock" />
+                </svg> Open daily · 9:00 AM – 9:00 PM</p>
+            </figcaption>
+          </figure>
+
+          <div class="branches__slider reveal" data-delay="150">
+            <div class="slider">
+              <ul class="slider__track" id="branches-track">
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-1.jpg" alt="T. Nagar branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>T. Nagar</h3>
+                    <span class="branch-card__type">Unisex Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> Usman Road, T. Nagar</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-2.jpg" alt="Velachery branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>Velachery</h3>
+                    <span class="branch-card__type">Men's Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> 100 Feet Road, Velachery</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-3.jpg" alt="Adyar branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>Adyar</h3>
+                    <span class="branch-card__type">Unisex Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> LB Road, Adyar</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-4.jpg" alt="OMR branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>OMR</h3>
+                    <span class="branch-card__type">Beauty Studio</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> Thoraipakkam, OMR</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-5.jpg" alt="Porur branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>Porur</h3>
+                    <span class="branch-card__type">Men's Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> Mount Poonamallee Road, Porur</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-6.jpg" alt="Tambaram branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>Tambaram</h3>
+                    <span class="branch-card__type">Men's Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> GST Road, Tambaram</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+                <li class="branch-card">
+                  <div class="branch-card__img"><img src="assets/images/branch-7.jpg" alt="Nungambakkam branch interior"
+                      loading="lazy" /></div>
+                  <div class="branch-card__body">
+                    <h3>Nungambakkam</h3>
+                    <span class="branch-card__type">Unisex Salon</span>
+                    <p class="branch-card__addr"><svg>
+                        <use href="#i-pin" />
+                      </svg> Khader Nawaz Khan Road</p>
+                    <a href="#contact" class="btn btn--primary btn--sm">View <svg>
+                        <use href="#i-arrow-right" />
+                      </svg></a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="slider-nav slider-nav--end">
+              <button class="slider-btn" data-slider-prev="branches-track" aria-label="Previous branches"><svg>
+                  <use href="#i-arrow-left" />
+                </svg></button>
+              <button class="slider-btn" data-slider-next="branches-track" aria-label="Next branches"><svg>
+                  <use href="#i-arrow-right" />
+                </svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text reveal">
+            <span class="eyebrow">Inside Jack's Club</span>
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-desc">Discover premium salon services designed to enhance your style, confidence, and
+              natural beauty.</p>
+          </div>
+          <div class="section-head__actions reveal" data-delay="100">
+            <a href="#gallery" class="btn btn--primary">View All</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" data-direction="left">
+        <div class="marquee__track">
+          <button class="gallery-item"><img src="assets/images/gallery-1.jpg" alt="Classic barbershop interior"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-2.jpg" alt="Modern salon lounge"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-3.jpg" alt="Stylist blow-drying a client"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-4.jpg" alt="Minimal salon stations"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-5.jpg" alt="Barber cutting curly hair"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-6.jpg" alt="Bright salon workspace"
+              loading="lazy" /></button>
+        </div>
+      </div>
+      <div class="marquee" data-direction="right">
+        <div class="marquee__track">
+          <button class="gallery-item"><img src="assets/images/gallery-7.jpg" alt="Grooming tools laid out"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-8.jpg" alt="Hair colour application"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-9.jpg" alt="Leather barber chair"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-10.jpg" alt="Head massage at the spa"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-11.jpg" alt="Stylist finishing a blow-dry"
+              loading="lazy" /></button>
+          <button class="gallery-item"><img src="assets/images/gallery-12.jpg" alt="Skin fade with razor detail"
+              loading="lazy" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__card reveal">
+          <div class="cta__content">
+            <span class="cta__script">Look Sharp. Feel Confident.</span>
+            <h2 class="cta__title" id="cta-title">Your Style, <br /><span class="text-accent">Our Passion.</span></h2>
+            <p class="cta__lead">Experience premium grooming, expert styling, and exceptional service designed just for
+              you.</p>
+            <ul class="cta__features">
+              <li><svg>
+                  <use href="#i-scissors" />
+                </svg> Expert <br />Stylists</li>
+              <li><svg>
+                  <use href="#i-award" />
+                </svg> Premium <br />Services</li>
+              <li><svg>
+                  <use href="#i-leaf" />
+                </svg> Quality <br />Products</li>
+            </ul>
+            <a href="#appointment" class="btn btn--primary btn--lg"><svg>
+                <use href="#i-calendar" />
+              </svg> Book Your Appointment Now</a>
+          </div>
+          <div class="cta__media">
+            <img src="assets/images/cta-barber.jpg" alt="Barber styling a client's hair" loading="lazy" />
+            <span class="cta__tag">Because You <br /><em>Deserve the Best!</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text reveal">
+            <span class="eyebrow">Kind words</span>
+            <h2 class="section-title">Testimonial</h2>
+            <p class="section-desc">Hear from the clients who trust us with their style, confidence, and natural beauty.
+            </p>
+          </div>
+          <div class="section-head__actions reveal" data-delay="100">
+            <div class="slider-nav">
+              <button class="slider-btn" data-slider-prev="testimonial-track" aria-label="Previous testimonials"><svg>
+                  <use href="#i-arrow-left" />
+                </svg></button>
+              <button class="slider-btn" data-slider-next="testimonial-track" aria-label="Next testimonials"><svg>
+                  <use href="#i-arrow-right" />
+                </svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider">
+          <ul class="slider__track" id="testimonial-track">
+            <li class="t-card">
+              <svg class="t-card__quote">
+                <use href="#i-quote" />
+              </svg>
+              <div class="stars"><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg></div>
+              <p>I had an amazing experience at Jack's Club. The team was professional and welcoming from start to
+                finish. My haircut and beard styling were exactly what I wanted. Highly recommended!</p>
+              <div class="t-card__author">
+                <img src="assets/images/avatar-1.jpg" alt="" loading="lazy" />
+                <div><strong>Robert Colman</strong><span>Anna Nagar</span></div>
+              </div>
+            </li>
+            <li class="t-card">
+              <svg class="t-card__quote">
+                <use href="#i-quote" />
+              </svg>
+              <div class="stars"><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg></div>
+              <p>The hair spa and facial left me feeling brand new. The salon is spotless, modern and so relaxing —
+                easily the best beauty studio I've visited in the city.</p>
+              <div class="t-card__author">
+                <img src="assets/images/avatar-2.jpg" alt="" loading="lazy" />
+                <div><strong>Priya Raman</strong><span>Velachery</span></div>
+              </div>
+            </li>
+            <li class="t-card">
+              <svg class="t-card__quote">
+                <use href="#i-quote" />
+              </svg>
+              <div class="stars"><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg></div>
+              <p>Booked a royal shave before a wedding and it was spot on. Hot towels, sharp lines and great
+                conversation. These guys really know their craft.</p>
+              <div class="t-card__author">
+                <img src="assets/images/avatar-3.jpg" alt="" loading="lazy" />
+                <div><strong>Arjun Mehta</strong><span>T. Nagar</span></div>
+              </div>
+            </li>
+            <li class="t-card">
+              <svg class="t-card__quote">
+                <use href="#i-quote" />
+              </svg>
+              <div class="stars"><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg></div>
+              <p>My stylist listened carefully and gave me the exact cut I'd been describing for months. Friendly team,
+                premium products and zero waiting time.</p>
+              <div class="t-card__author">
+                <img src="assets/images/avatar-4.jpg" alt="" loading="lazy" />
+                <div><strong>Sarah Thomas</strong><span>Adyar</span></div>
+              </div>
+            </li>
+            <li class="t-card">
+              <svg class="t-card__quote">
+                <use href="#i-quote" />
+              </svg>
+              <div class="stars"><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg><svg>
+                  <use href="#i-star" />
+                </svg></div>
+              <p>Been a regular for three years now. Consistent quality at every branch I've tried, and the staff always
+                remember how I like my fade.</p>
+              <div class="t-card__author">
+                <img src="assets/images/avatar-5.jpg" alt="" loading="lazy" />
+                <div><strong>David Wilson</strong><span>OMR</span></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= APPOINTMENT ================= -->
+    <section class="appointment section" id="appointment">
+      <div class="container appointment__grid">
+        <div class="appointment__text reveal">
+          <span class="eyebrow">Book a visit</span>
+          <h2 class="section-title">Appointments Made Easier Than Ever</h2>
+          <p class="section-desc">Pick a service, choose a time that suits you, and our team will confirm your slot
+            within minutes. Walk in, relax, and leave looking your best.</p>
+          <ul class="appointment__points">
+            <li><svg>
+                <use href="#i-check" />
+              </svg> Instant confirmation by call or WhatsApp</li>
+            <li><svg>
+                <use href="#i-check" />
+              </svg> Free consultation with every first visit</li>
+            <li><svg>
+                <use href="#i-check" />
+              </svg> Flexible rescheduling, no extra charges</li>
+          </ul>
+          <a href="#services" class="link-arrow">View Our Services <svg>
+              <use href="#i-arrow-right" />
+            </svg></a>
+        </div>
+
+        <div class="appointment__panel reveal" data-delay="150">
+          <img class="appointment__img" src="assets/images/appointment.jpg" alt="" loading="lazy" />
+          <form class="form" id="appointment-form" novalidate>
+            <h3 class="form__title">Book an Appointment</h3>
+            <div class="field">
+              <label for="f-name">Your Name</label>
+              <input id="f-name" name="name" type="text" placeholder="John Doe" autocomplete="name" required />
+              <small class="field__error">Please enter your name.</small>
+            </div>
+            <div class="field">
+              <label for="f-phone">Your Phone Number</label>
+              <input id="f-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel"
+                pattern="^[+0-9 ()-]{10,}$" required />
+              <small class="field__error">Please enter a valid phone number.</small>
+            </div>
+            <div class="field">
+              <label for="f-email">Your Email</label>
+              <input id="f-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"
+                required />
+              <small class="field__error">Please enter a valid email.</small>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="f-service">Our Services</label>
+                <select id="f-service" name="service" required>
+                  <option value="" disabled selected>Choose one</option>
+                  <option>Hair Cut</option>
+                  <option>Beard Styling</option>
+                  <option>Royal Shave</option>
+                  <option>Hair Styling</option>
+                  <option>Hair Spa</option>
+                  <option>Facial &amp; Cleanup</option>
+                  <option>Bridal Makeup</option>
+                  <option>Body Massage</option>
+                </select>
+                <small class="field__error">Please choose a service.</small>
+              </div>
+              <div class="field">
+                <label for="f-date">Preferred Date</label>
+                <input id="f-date" name="date" type="date" required />
+                <small class="field__error">Please pick a date.</small>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block btn--lg">Book Appointment <svg>
+                <use href="#i-arrow-right" />
+              </svg></button>
+            <p class="form__success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#home" class="logo logo--footer" aria-label="Jack's Club home">
+            <img class="logo__img" src="assets/images/logo.png" alt="" width="64" height="64" loading="lazy" />
+            <span class="logo__text">Jack's <em>Club</em></span>
+          </a>
+          <p>Luxury hair salon &amp; beauty studio. Premium grooming, expert styling and exceptional service across 7+
+            branches.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg>
+                <use href="#i-instagram" />
+              </svg></a>
+            <a href="#" aria-label="Facebook"><svg>
+                <use href="#i-facebook" />
+              </svg></a>
+            <a href="#" aria-label="YouTube"><svg>
+                <use href="#i-youtube" />
+              </svg></a>
+            <a href="#" aria-label="WhatsApp"><svg>
+                <use href="#i-whatsapp" />
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#branches">Branches</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Hair Cut &amp; Styling</a></li>
+            <li><a href="#services">Beard Grooming</a></li>
+            <li><a href="#services">Hair Spa</a></li>
+            <li><a href="#services">Facial &amp; Skin Care</a></li>
+            <li><a href="#services">Bridal Makeup</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul class="footer__contact">
+            <li><svg>
+                <use href="#i-pin" />
+              </svg> 2nd Avenue, Anna Nagar, Chennai</li>
+            <li><svg>
+                <use href="#i-phone" />
+              </svg> <a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li><svg>
+                <use href="#i-mail" />
+              </svg> <a href="mailto:hello@jacksclub.in">hello@jacksclub.in</a></li>
+            <li><svg>
+                <use href="#i-clock" />
+              </svg> Mon – Sun · 9:00 AM – 9:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Jack's Club. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lightbox__close" aria-label="Close preview"><svg>
+        <use href="#i-close" />
+      </svg></button>
+    <img src="" alt="" />
+  </div>
+
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><svg>
+      <use href="#i-arrow-right" />
+    </svg></a>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
