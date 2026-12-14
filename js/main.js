@@ -204,12 +204,32 @@
     const firstBad = fields[results.indexOf(false)];
     if (firstBad) { firstBad.focus(); return; }
 
-    // TODO: connect to your backend / email service / WhatsApp API here.
+    // Send the request as an Instagram DM: copy it, then open the salon's Instagram inbox.
     const data = Object.fromEntries(new FormData(form));
-    console.info('Appointment request:', data);
+    const branchOpt = $('#f-branch', form).selectedOptions[0];
+    const handle = branchOpt?.dataset.ig || 'jacksclubtnagar';
+    const text = [
+      "Hi Jack's Club! I'd like to book an appointment.",
+      `Name: ${data.name}`,
+      `Phone: ${data.phone}`,
+      `Salon: ${data.branch}`,
+      `Service: ${data.service}`,
+      `Preferred date: ${data.date}`,
+    ].join('\n');
 
     const msg = $('.form__success', form);
-    msg.textContent = `Thank you, ${data.name.split(' ')[0]}! We'll call you shortly to confirm your ${data.service} appointment.`;
+    const first = data.name.split(' ')[0];
+    const done = (copied) => {
+      msg.textContent = copied
+        ? `Thanks, ${first}! Your request is copied. Paste it in the Instagram chat with @${handle} and send.`
+        : `Thanks, ${first}! Please message @${handle} on Instagram with: ${text.replace(/\n/g, ' · ')}`;
+    };
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(text).then(() => done(true), () => done(false));
+    } else {
+      done(false);
+    }
+    window.open(`https://ig.me/m/${handle}`, '_blank', 'noopener');
     form.reset();
   });
 
